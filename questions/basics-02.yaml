@@ -1,0 +1,11 @@
+id: basics-02
+lang: fr
+topic: basics
+question: C'est quoi l'encapsulation ?
+variants:
+- Comment un paquet est construit couche par couche ?
+- explique encapsulation reseau
+- comment les données sont emballées sur le réseau ?
+- je comprends pas l'encapsulation
+- c'est quoi un en-tête et une charge utile ?
+- explique simplement l'encapsulation

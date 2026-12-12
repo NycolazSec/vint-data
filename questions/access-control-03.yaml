@@ -1,0 +1,11 @@
+id: access-control-03
+lang: fr
+topic: access-control
+question: C'est quoi une ACL ?
+variants:
+- Comment fonctionne une ACL sur un routeur Cisco ?
+- ACL standard ou étendue, où les placer ?
+- Quelle différence entre filtrage sans état et avec état ?
+- c'est quoi un pare-feu stateful ?
+- pourquoi mon acl bloque tout ?
+- à quoi sert le mot-clé established dans une ACL ?

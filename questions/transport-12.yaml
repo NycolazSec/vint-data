@@ -1,0 +1,10 @@
+id: transport-12
+lang: fr
+topic: transport
+question: C'est quoi le keepalive TCP ?
+variants:
+- Pourquoi mes connexions SSH se coupent quand je ne fais rien ?
+- keepalive vs timeout nat
+- keepalive ça sert à quoi ?
+- pourquoi ma connexion ssh coupe après un moment ?
+- explique simplement le keepalive

@@ -1,0 +1,11 @@
+id: security-03
+lang: fr
+topic: security
+question: Pourquoi exposer Ollama sur Internet est dangereux ?
+variants:
+- Mon Ollama est accessible depuis Internet c grave ?
+- ollama port 11434 securite
+- Comment sécuriser Ollama ?
+- ollama ouvert sur internet c'est risqué ?
+- comment protéger ollama ?
+- explique les risques d'un ollama exposé

@@ -1,0 +1,10 @@
+id: security-09
+lang: fr
+topic: security
+question: C'est quoi un IDS et un IPS ?
+variants:
+- Suricata vs Snort
+- detection d'intrusion reseau c koi
+- ids ça sert à quoi ?
+- c'est quoi la différence entre ids et ips ?
+- explique simplement la détection d'intrusion

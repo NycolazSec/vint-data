@@ -1,0 +1,13 @@
+id: security-01
+lang: fr
+topic: security
+question: Comment fonctionne un pare-feu à états ?
+variants:
+- stateful vs stateless firewall
+- C'est quoi conntrack ?
+- Explique un pare-feu.
+- c'est quoi un pare-feu ?
+- un firewall ça sert à quoi ?
+- explique simplement un pare-feu
+- c'est quoi un firewall ?
+- nftables iptables c'est quoi ?

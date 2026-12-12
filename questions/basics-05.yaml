@@ -1,0 +1,12 @@
+id: basics-05
+lang: fr
+topic: basics
+question: Comment marche traceroute ?
+variants:
+- Explique le fonctionnement de traceroute.
+- traceroute il fait comment pour trouver les routeurs ?
+- traceroute ça sert à quoi ?
+- comment voir par où passent mes paquets ?
+- explique simplement traceroute
+- pourquoi traceroute affiche des étoiles ?
+- c'est quoi mtr et traceroute ?

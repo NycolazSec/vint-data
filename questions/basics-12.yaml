@@ -1,0 +1,12 @@
+id: basics-12
+lang: fr
+topic: basics
+question: Comment fonctionne SLAAC ?
+variants:
+- C'est quoi l'autoconfiguration IPv6 ?
+- slaac vs dhcpv6
+- D'où vient l'adresse IPv6 de ma machine ?
+- comment ma machine obtient une adresse IPv6 toute seule ?
+- slaac ça sert à quoi ?
+- c'est quoi les annonces de routeur IPv6 ?
+- explique simplement SLAAC

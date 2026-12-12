@@ -1,0 +1,12 @@
+id: crypto-02
+lang: fr
+topic: crypto
+question: Comment fonctionnent les certificats et la PKI ?
+variants:
+- C'est quoi une autorité de certification ?
+- chaine de certificats c koi
+- Comment le navigateur vérifie un certificat ?
+- un certificat ça sert à quoi ?
+- c'est quoi let's encrypt ?
+- explique simplement les certificats
+- pourquoi mon navigateur dit certificat invalide ?

@@ -1,0 +1,11 @@
+id: basics-04
+lang: fr
+topic: basics
+question: Quelle est la structure d'un en-tête IPv4 ?
+variants:
+- Détaille l'en-tête IP.
+- champs de l'entête ipv4
+- qu'est-ce qu'il y a dans un paquet IP ?
+- c'est quoi le TTL d'un paquet ?
+- explique les champs d'un paquet IPv4
+- à quoi sert le champ protocole IP ?

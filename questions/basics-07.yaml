@@ -1,0 +1,13 @@
+id: basics-07
+lang: fr
+topic: basics
+question: C'est quoi le MTU ?
+variants:
+- Différence entre MTU et MSS ?
+- Explique la fragmentation IP.
+- mtu mss fragmentation
+- mtu ça sert à quoi ?
+- c'est quoi la fragmentation ?
+- pourquoi 1500 octets ?
+- explique simplement le MTU
+- c'est quoi la différence entre mtu et mss ?

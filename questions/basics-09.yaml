@@ -1,0 +1,13 @@
+id: basics-09
+lang: fr
+topic: basics
+question: Explique le CIDR.
+variants:
+- Pourquoi on n'utilise plus les classes A, B, C ?
+- c'est quoi un /24
+- Comment fonctionne le découpage en sous-réseaux ?
+- c'est quoi la notation /24 ?
+- à quoi sert le chiffre après le slash dans une adresse ?
+- je comprends pas les masques de sous-réseau
+- explique simplement le CIDR
+- c'est quoi un masque de sous-réseau ?

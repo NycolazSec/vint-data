@@ -1,0 +1,12 @@
+id: transport-09
+lang: fr
+topic: transport
+question: Que se passe-t-il quand on scanne un port TCP ?
+variants:
+- Différence entre port ouvert, fermé et filtré ?
+- open closed filtered c quoi
+- Comment un scanner sait qu'un port est ouvert ?
+- c'est quoi un port filtré ?
+- différence entre un port fermé et un port filtré ?
+- comment un scan sait si un port est ouvert ?
+- explique simplement un scan de port

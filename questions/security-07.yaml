@@ -1,0 +1,12 @@
+id: security-07
+lang: fr
+topic: security
+question: C'est quoi une attaque de l'homme du milieu ?
+variants:
+- Comment fonctionne un MITM ?
+- man in the middle c koi
+- Le Wi-Fi public est-il dangereux ?
+- mitm c'est quoi ?
+- c'est quoi l'usurpation ARP ?
+- explique simplement l'homme du milieu
+- comment on intercepte du trafic ?

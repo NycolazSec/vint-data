@@ -1,0 +1,11 @@
+id: routing-dns-08
+lang: fr
+topic: routing-dns
+question: Quelle différence entre DoH et DoT ?
+variants:
+- C'est quoi DNS over HTTPS ?
+- dns chiffré doh dot doq
+- Faut-il utiliser DoH ?
+- dns chiffré c'est quoi ?
+- doh ça sert à quoi ?
+- explique simplement DNS over TLS

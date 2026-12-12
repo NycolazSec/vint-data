@@ -1,0 +1,12 @@
+id: transport-05
+lang: fr
+topic: transport
+question: Comment TCP détecte et retransmet les pertes ?
+variants:
+- C'est quoi SACK ?
+- retransmission tcp rto
+- fast retransmit c'est quoi
+- que se passe-t-il quand un paquet TCP est perdu ?
+- c'est quoi une retransmission ?
+- c'est quoi les ack dupliqués ?
+- explique simplement le RTO

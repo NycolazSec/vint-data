@@ -1,0 +1,12 @@
+id: transport-03
+lang: fr
+topic: transport
+question: Comment fonctionne la fenêtre glissante TCP ?
+variants:
+- C'est quoi le contrôle de flux TCP ?
+- window size tcp
+- Explique la fenêtre de réception.
+- c'est quoi la fenêtre TCP ?
+- rwnd c'est quoi ?
+- explique simplement le contrôle de flux
+- pourquoi mon débit plafonne sur une longue distance ?

@@ -1,0 +1,12 @@
+id: access-control-01
+lang: fr
+topic: access-control
+question: Quelle différence pratique entre ACL sur switch L3, filtrage pare-feu stateful et contrôle d'accès
+  par port type 802.1X ?
+variants:
+- 'ACL, pare-feu stateful ou 802.1X : lequel utiliser ?'
+- Quelle différence entre une ACL et un pare-feu ?
+- acl switch ou firewall c quoi la diff
+- Comment protéger un réseau d'entreprise avec des ACL, un pare-feu et du 802.1X ?
+- Est-ce qu'une ACL sur mon switch remplace un pare-feu ?
+- 802.1X ou pare-feu, quelle différence ?

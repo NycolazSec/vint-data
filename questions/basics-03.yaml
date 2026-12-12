@@ -1,0 +1,13 @@
+id: basics-03
+lang: fr
+topic: basics
+question: Comment fonctionne ARP ?
+variants:
+- C'est quoi ARP ?
+- explique arp
+- À quoi sert le protocole ARP ?
+- arp ça sert à quoi ?
+- comment une machine trouve l'adresse MAC d'une IP ?
+- c'est quoi une requête ARP ?
+- explique simplement ARP
+- c'est quoi la table ARP ?

@@ -1,0 +1,12 @@
+id: routing-dns-01
+lang: fr
+topic: routing-dns
+question: Comment un routeur choisit la route ?
+variants:
+- C'est quoi le longest prefix match ?
+- comment marche une table de routage
+- Explique la table de routage.
+- un routeur ça sert à quoi ?
+- c'est quoi une route par défaut ?
+- explique simplement le routage
+- comment un paquet trouve son chemin ?

@@ -1,0 +1,15 @@
+id: radio-01
+lang: fr
+topic: radio
+question: Comment calculer le bilan d'une liaison radio point à point ?
+variants:
+- Comment calculer l'atténuation en espace libre, la zone de Fresnel et la marge de fade sur un lien point
+  à point en 5 GHz ?
+- Comment calculer l'atténuation en espace libre ?
+- formule FSPL
+- c'est quoi la marge de fade ?
+- Comment calculer la marge d'évanouissement d'un lien radio ?
+- bilan de liaison wifi 5 GHz sur 10 km
+- Mon lien radio point à point en 5 GHz décroche, comment vérifier qu'il est bien dimensionné ?
+- Quelle puissance je reçois au bout d'un lien radio de 10 km ?
+- how do I compute a point-to-point radio link budget?

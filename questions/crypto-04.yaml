@@ -1,0 +1,12 @@
+id: crypto-04
+lang: fr
+topic: crypto
+question: Comment fonctionne SSH ?
+variants:
+- Explique l'architecture SSH.
+- ssh c koi en detail
+- Que se passe-t-il quand je me connecte en SSH ?
+- ssh ça sert à quoi ?
+- c'est quoi une clé ssh ?
+- explique simplement SSH
+- comment marche l'authentification par clé ?

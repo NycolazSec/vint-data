@@ -1,0 +1,13 @@
+id: routing-dns-05
+lang: fr
+topic: routing-dns
+question: Comment fonctionne la résolution DNS ?
+variants:
+- Que se passe-t-il quand je tape une adresse dans le navigateur ?
+- dns recursif iteratif
+- Explique le DNS de A à Z.
+- dns ça sert à quoi ?
+- c'est quoi un serveur DNS ?
+- explique simplement le DNS
+- comment un nom de domaine devient une adresse IP ?
+- je comprends pas le DNS

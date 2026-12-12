@@ -1,0 +1,10 @@
+id: crypto-10
+lang: fr
+topic: crypto
+question: Quelles sont les différences entre HTTP/1.1, HTTP/2 et HTTP/3 ?
+variants:
+- http2 c'est quoi la différence
+- Pourquoi HTTP/2 est plus rapide ?
+- c'est quoi la différence entre http2 et http3 ?
+- http/2 ça sert à quoi ?
+- explique simplement les versions de HTTP

@@ -1,0 +1,12 @@
+id: crypto-07
+lang: fr
+topic: crypto
+question: Différence entre chiffrement symétrique et asymétrique ?
+variants:
+- Explique AES et RSA.
+- chiffrement symetrique asymetrique c koi
+- Comment marche le chiffrement à clé publique ?
+- c'est quoi une clé publique ?
+- aes ou rsa c'est quoi la différence ?
+- explique simplement le chiffrement
+- c'est quoi une clé privée ?

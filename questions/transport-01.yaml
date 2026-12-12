@@ -1,0 +1,16 @@
+id: transport-01
+lang: fr
+topic: transport
+question: Explique la poignée de main TCP.
+variants:
+- Comment s'établit une connexion TCP ?
+- three way handshake c koi
+- SYN SYN-ACK ACK ça marche comment ?
+- c'est quoi la différence entre SYN et ACK ?
+- c'est quoi un SYN ?
+- c'est quoi un ACK en TCP ?
+- syn et ack ça sert à quoi ?
+- c'est quoi les drapeaux TCP ?
+- explique simplement le three-way handshake
+- c'est quoi un SYN-ACK ?
+- comment se ferme une connexion TCP ?

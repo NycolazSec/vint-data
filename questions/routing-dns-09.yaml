@@ -1,0 +1,12 @@
+id: routing-dns-09
+lang: fr
+topic: routing-dns
+question: Comment fonctionnent les enregistrements SPF, DKIM et DMARC ?
+variants:
+- Comment empêcher qu'on usurpe mon domaine par mail ?
+- spf dkim dmarc c koi
+- spf ça sert à quoi ?
+- c'est quoi dkim ?
+- dmarc c'est quoi ?
+- pourquoi mes mails arrivent en spam ?
+- explique simplement spf dkim dmarc

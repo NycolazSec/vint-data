@@ -1,0 +1,12 @@
+id: security-05
+lang: fr
+topic: security
+question: Comment fonctionne une attaque par force brute SSH et comment s'en protéger ?
+variants:
+- fail2ban c koi
+- Des milliers de tentatives de connexion SSH dans mes logs, que faire ?
+- Comment fonctionne fail2ban ?
+- c'est quoi la force brute ?
+- plein de tentatives de connexion ssh c'est normal ?
+- fail2ban ça sert à quoi ?
+- explique simplement le brute force

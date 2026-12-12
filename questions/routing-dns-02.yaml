@@ -1,0 +1,11 @@
+id: routing-dns-02
+lang: fr
+topic: routing-dns
+question: Comment fonctionne OSPF ?
+variants:
+- OSPF c koi
+- Explique les aires OSPF.
+- Différence entre OSPF et RIP ?
+- ospf ça sert à quoi ?
+- explique simplement OSPF
+- c'est quoi un protocole à état de liens ?

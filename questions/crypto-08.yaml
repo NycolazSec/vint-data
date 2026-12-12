@@ -1,0 +1,12 @@
+id: crypto-08
+lang: fr
+topic: crypto
+question: C'est quoi une fonction de hachage ?
+variants:
+- Différence entre hachage et chiffrement ?
+- Comment stocker des mots de passe ?
+- md5 sha256 bcrypt argon2
+- un hash ça sert à quoi ?
+- c'est quoi sha256 ?
+- explique simplement le hachage
+- pourquoi md5 c'est plus sûr ?

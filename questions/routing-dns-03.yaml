@@ -1,0 +1,12 @@
+id: routing-dns-03
+lang: fr
+topic: routing-dns
+question: Comment fonctionne BGP ?
+variants:
+- C'est quoi BGP ?
+- Explique eBGP et iBGP.
+- bgp c koi un AS
+- bgp ça sert à quoi ?
+- c'est quoi un AS ?
+- explique simplement BGP
+- comment internet sait router entre opérateurs ?

@@ -1,0 +1,11 @@
+id: security-11
+lang: fr
+topic: security
+question: Comment trouver quel processus écoute sur un port ?
+variants:
+- Quelle commande pour voir les ports ouverts sur ma machine ?
+- netstat ss lsof
+- voir les ports en écoute linux
+- comment voir les ports ouverts sur linux ?
+- ss -ltnp ça sert à quoi ?
+- comment savoir ce qui écoute sur ma machine ?

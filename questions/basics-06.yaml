@@ -1,0 +1,13 @@
+id: basics-06
+lang: fr
+topic: basics
+question: C'est quoi ICMP ?
+variants:
+- À quoi sert ICMP ?
+- Faut-il bloquer tout ICMP au pare-feu ?
+- icmp on peut le bloquer ?
+- ping utilise quel protocole ?
+- icmp ça sert à quoi ?
+- c'est quoi un message destination unreachable ?
+- explique simplement ICMP
+- le ping c'est du tcp ou de l'udp ?

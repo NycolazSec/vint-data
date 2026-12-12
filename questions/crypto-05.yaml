@@ -1,0 +1,12 @@
+id: crypto-05
+lang: fr
+topic: crypto
+question: Comment sécuriser un serveur SSH ?
+variants:
+- Durcissement sshd_config ?
+- securiser ssh exposé internet
+- Quelles bonnes pratiques pour SSH ?
+- comment protéger mon ssh ?
+- il faut changer le port ssh ?
+- désactiver le mot de passe ssh comment ?
+- sshd_config quels réglages ?

@@ -1,0 +1,11 @@
+id: security-08
+lang: fr
+topic: security
+question: Quels sont les principes de base pour sécuriser un serveur exposé sur Internet ?
+variants:
+- Checklist sécurité serveur Linux
+- comment securiser mon vps
+- Par quoi commencer pour sécuriser un serveur ?
+- comment sécuriser un serveur ?
+- je viens de louer un vps je fais quoi pour la sécurité ?
+- les bases de la sécurité d'un serveur ?

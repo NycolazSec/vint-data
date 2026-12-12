@@ -1,0 +1,11 @@
+id: basics-16
+lang: fr
+topic: basics
+question: C'est quoi le Spanning Tree ?
+variants:
+- À quoi sert STP ?
+- boucle réseau switch c quoi
+- stp ça sert à quoi ?
+- pourquoi une boucle entre deux switchs fait tout tomber ?
+- explique simplement le spanning tree
+- c'est quoi une tempête de broadcast ?

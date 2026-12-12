@@ -1,0 +1,11 @@
+id: routing-dns-06
+lang: fr
+topic: routing-dns
+question: Pourquoi un résolveur DNS ouvert est dangereux ?
+variants:
+- C'est quoi l'amplification DNS ?
+- dns open resolver risque
+- Comment sécuriser mon serveur DNS ?
+- c'est quoi un résolveur ouvert ?
+- pourquoi fermer la récursion DNS ?
+- explique simplement l'amplification DNS

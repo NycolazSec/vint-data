@@ -1,0 +1,10 @@
+id: crypto-03
+lang: fr
+topic: crypto
+question: C'est quoi la confidentialité persistante ?
+variants:
+- perfect forward secrecy c koi
+- Pourquoi l'échange de clés RSA est abandonné ?
+- forward secrecy ça sert à quoi ?
+- explique simplement la PFS
+- c'est quoi ECDHE ?

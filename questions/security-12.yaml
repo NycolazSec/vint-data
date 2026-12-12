@@ -1,0 +1,12 @@
+id: security-12
+lang: fr
+topic: security
+question: Comment utiliser tcpdump ?
+variants:
+- Capturer le trafic réseau en ligne de commande
+- tcpdump exemples
+- Comment voir les paquets qui arrivent sur un port ?
+- tcpdump ça sert à quoi ?
+- comment capturer des paquets ?
+- explique simplement tcpdump
+- comment voir le trafic sur une interface ?

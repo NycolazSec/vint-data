@@ -1,0 +1,13 @@
+id: transport-10
+lang: fr
+topic: transport
+question: C'est quoi un port et un socket ?
+variants:
+- Combien de connexions max sur un serveur ?
+- Un serveur web peut-il avoir plus de 65535 connexions ?
+- explique les ports éphémères
+- c'est quoi un port réseau ?
+- ça sert à quoi un port ?
+- différence entre port et socket ?
+- explique simplement les ports
+- c'est quoi un port éphémère ?

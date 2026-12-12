@@ -1,0 +1,12 @@
+id: transport-07
+lang: fr
+topic: transport
+question: C'est quoi QUIC ?
+variants:
+- Comment fonctionne HTTP/3 ?
+- quic vs tcp
+- Pourquoi QUIC est sur UDP ?
+- quic ça sert à quoi ?
+- c'est quoi la différence entre quic et tcp ?
+- explique simplement QUIC
+- http/3 c'est quoi ?

@@ -1,0 +1,11 @@
+id: routing-dns-07
+lang: fr
+topic: routing-dns
+question: C'est quoi l'empoisonnement de cache DNS ?
+variants:
+- Explique l'attaque Kaminsky.
+- dns cache poisoning
+- Comment DNSSEC protège ?
+- dns poisoning c'est quoi ?
+- dnssec ça sert à quoi ?
+- explique simplement l'attaque Kaminsky

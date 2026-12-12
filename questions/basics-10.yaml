@@ -1,0 +1,12 @@
+id: basics-10
+lang: fr
+topic: basics
+question: Quelles sont les plages d'adresses IPv4 privées ?
+variants:
+- C'est quoi la RFC 1918 ?
+- liste des ip privées
+- Quelles adresses IPv4 sont réservées ?
+- c'est quoi une IP privée ?
+- quelles IP ne sont pas routées sur internet ?
+- différence entre ip privée et ip publique ?
+- 10.0.0.0 192.168 172.16 c'est quoi ?

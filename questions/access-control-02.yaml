@@ -1,0 +1,11 @@
+id: access-control-02
+lang: fr
+topic: access-control
+question: C'est quoi 802.1X ?
+variants:
+- Comment fonctionne l'authentification 802.1X ?
+- 802.1x radius eap comment ça marche
+- Comment empêcher n'importe qui de se brancher sur une prise réseau de l'entreprise ?
+- c'est quoi le MAB sur un switch ?
+- EAP-TLS ou PEAP pour le 802.1X ?
+- c koi le nac 802.1x

@@ -1,0 +1,11 @@
+id: security-02
+lang: fr
+topic: security
+question: Pourquoi Docker contourne UFW ?
+variants:
+- Mon pare-feu UFW bloque le port mais il est quand même ouvert avec Docker
+- docker ports ouverts malgré ufw
+- Comment exposer un conteneur seulement en local ?
+- mon conteneur docker est joignable malgré ufw
+- docker ouvre des ports tout seul ?
+- explique docker et le pare-feu

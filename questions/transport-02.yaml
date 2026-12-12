@@ -1,0 +1,12 @@
+id: transport-02
+lang: fr
+topic: transport
+question: Quels sont les états d'une connexion TCP ?
+variants:
+- C'est quoi TIME_WAIT ?
+- Pourquoi j'ai plein de connexions en TIME_WAIT ?
+- close_wait vs time_wait
+- time_wait ça sert à quoi ?
+- c'est quoi ESTABLISHED dans netstat ?
+- explique les états TCP de ss
+- c'est quoi close_wait ?

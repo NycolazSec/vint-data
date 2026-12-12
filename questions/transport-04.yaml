@@ -1,0 +1,13 @@
+id: transport-04
+lang: fr
+topic: transport
+question: Explique le contrôle de congestion TCP.
+variants:
+- slow start c'est quoi ?
+- Comment TCP évite de saturer le réseau ?
+- Différence entre Reno, CUBIC et BBR ?
+- c'est quoi cwnd ?
+- explique simplement le slow start
+- c'est quoi BBR ?
+- cubic c'est quoi ?
+- comment TCP s'adapte au débit du réseau ?

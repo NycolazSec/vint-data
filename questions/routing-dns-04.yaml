@@ -1,0 +1,11 @@
+id: routing-dns-04
+lang: fr
+topic: routing-dns
+question: C'est quoi un détournement BGP ?
+variants:
+- C'est quoi la RPKI ?
+- Comment protéger ses préfixes BGP ?
+- bgp hijack rpki roa
+- c'est quoi un hijack BGP ?
+- rpki ça sert à quoi ?
+- explique simplement le détournement de préfixe

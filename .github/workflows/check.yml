@@ -1,0 +1,43 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: PyYAML
+        run: python3 -c "import yaml" 2>/dev/null || sudo apt-get install -y python3-yaml
+
+      - name: Questions and answers
+        run: python3 tools/check.py --stats
+
+      - name: Sign-off and authorship
+        if: github.event_name == 'pull_request'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          status=0
+          for c in $(git rev-list "$BASE..$HEAD"); do
+            if ! git log -1 --format=%B "$c" | grep -q '^Signed-off-by: '; then
+              echo "::error::commit $c has no Signed-off-by line: commit with git commit -s"
+              status=1
+            fi
+          done
+          git diff --name-only --diff-filter=AM "$BASE...$HEAD" > "$RUNNER_TEMP/changed.txt"
+          xargs -a "$RUNNER_TEMP/changed.txt" python3 tools/check.py --author "$AUTHOR" || status=1
+          exit $status

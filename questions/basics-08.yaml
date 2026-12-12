@@ -1,0 +1,13 @@
+id: basics-08
+lang: fr
+topic: basics
+question: Comment fonctionne le NAT ?
+variants:
+- C'est quoi le NAT et le PAT ?
+- explique le nat sur une box
+- Le NAT est-il une sécurité ?
+- nat ça sert à quoi ?
+- comment plusieurs machines partagent une seule IP publique ?
+- c'est quoi la traduction d'adresses ?
+- explique simplement le NAT de ma box
+- c'est quoi le PAT ?

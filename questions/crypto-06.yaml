@@ -1,0 +1,11 @@
+id: crypto-06
+lang: fr
+topic: crypto
+question: C'est quoi l'échange de clés post-quantique dans SSH ?
+variants:
+- OpenSSH post-quantique c koi ?
+- mlkem768x25519 c'est quoi ?
+- Pourquoi OpenSSH affiche un avertissement post-quantique ?
+- ssh post quantique ça sert à quoi ?
+- c'est quoi ml-kem ?
+- explique simplement le post-quantique dans ssh

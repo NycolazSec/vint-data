@@ -1,0 +1,13 @@
+id: basics-15
+lang: fr
+topic: basics
+question: C'est quoi un VLAN ?
+variants:
+- Comment fonctionne 802.1Q ?
+- vlan tagué non tagué
+- Explique trunk et access sur un switch.
+- vlan ça sert à quoi ?
+- comment séparer des réseaux sur un même switch ?
+- explique simplement les VLAN
+- c'est quoi un port trunk ?
+- je comprends pas les VLAN

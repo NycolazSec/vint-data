@@ -1,0 +1,10 @@
+id: transport-11
+lang: fr
+topic: transport
+question: C'est quoi l'algorithme de Nagle ?
+variants:
+- Pourquoi TCP_NODELAY ?
+- latence ssh nagle delayed ack
+- nagle ça sert à quoi ?
+- pourquoi désactiver nagle ?
+- explique simplement tcp_nodelay

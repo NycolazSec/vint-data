@@ -1,0 +1,12 @@
+id: crypto-09
+lang: fr
+topic: crypto
+question: Quels en-têtes de sécurité HTTP mettre ?
+variants:
+- C'est quoi HSTS ?
+- Explique CSP.
+- headers securite site web
+- c'est quoi les headers de sécurité ?
+- hsts ça sert à quoi ?
+- c'est quoi content-security-policy ?
+- explique simplement les en-têtes de sécurité

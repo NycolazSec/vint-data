@@ -1,0 +1,11 @@
+id: security-10
+lang: fr
+topic: security
+question: Comment fonctionne un scan de ports et est-ce légal ?
+variants:
+- Ai-je le droit de scanner un serveur ?
+- scanner un site c'est illégal ?
+- Scanner un réseau, quelles règles ?
+- scanner un serveur c'est légal ?
+- j'ai le droit de scanner mon réseau ?
+- un scan de port c'est une attaque ?

@@ -1,0 +1,10 @@
+id: security-04
+lang: fr
+topic: security
+question: Pourquoi exposer l'API Kubernetes ou le kubelet est dangereux ?
+variants:
+- port 6443 10250 ouvert c grave
+- securiser un cluster kubernetes expose
+- kubernetes exposé sur internet c'est grave ?
+- comment protéger l'api kubernetes ?
+- le kubelet ouvert c'est risqué ?
